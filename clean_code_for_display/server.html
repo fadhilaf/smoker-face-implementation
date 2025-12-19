@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasifikasi Wajah Perokok</title>
+</head>
+<body>
+<h2>Klasifikasi Wajah Perokok</h2>
+<form id="uploadForm" enctype="multipart/form-data">
+    <input type="file" id="fileInput" name="file" accept="image/*" required>
+    <button type="submit">Upload</button>
+</form>
+<p id="result"></p>
+
+<div>
+    <h3>Gambar yang diupload:</h3>
+    <img id="uploadedImage" style="max-width: 500px; display: none;" />
+</div>
+<div id="croppedFacesContainer"  style="display: flex; flex-wrap: wrap; gap: 10px;">
+</div>
+
+<script src="server.js"> </script>
+</body>
+
+</html>
